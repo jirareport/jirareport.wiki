@@ -1,8 +1,8 @@
 # Cadastro de projetos
 
 A tela de cadastro de projetos é [http://localhost:8080/projects](http://localhost:8080/projects). Para cadastrar um produto novo, pode seguir as instruções da [configuração inicial](/LeonardoFerreiraa/jirareport/wiki/Configuração-inicial). Uma vez cadastrado o projeto, ele vai aparecer na listagem:
-IMAGEM
 
+![Listagem de períodos](jirareport.github.io/images/jiratorio-periodos-listagem.png)
 
 ## Alterar configurações
 Quando já temos nosso projeto cadastrado, as vezes sentimos a necessidade de fazer alguma alteração nas configurações. Basta clicar no botão de **Configurações** e aparecerá a tela de configuração preenchida com os valores salvos no banco.
